@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="FullSignature">
+  <Class Name="ElektronikAtikProjesi.Core.Models.AtikKaydi">
+    <Position X="10.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAIAgAAEAAAIAAiAAAAAAAIAAAAAAA=</HashCode>
+      <FileName>Models\AtikKaydi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ElektronikAtikProjesi.Core.Models.BeyazEsya">
+    <Position X="6.5" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAEAAABAAAAAAAAAAAAAAIAAAAAAA=</HashCode>
+      <FileName>Models\BeyazEsya.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ElektronikAtikProjesi.Core.Models.Bilgisayar">
+    <Position X="8.25" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAEAAAAAAAEAAAAAAAAAAIAAAAAAA=</HashCode>
+      <FileName>Models\Bilgisayar.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ElektronikAtikProjesi.Core.Models.BireyselKullanici">
+    <Position X="0.5" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAIAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\BireyselKullanici.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ElektronikAtikProjesi.Core.Models.ElektronikAtik">
+    <Position X="4.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAACEAAAAAAAAAAgAAAAAAAIIAQAQAA=</HashCode>
+      <FileName>Models\ElektronikAtik.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="ElektronikAtikProjesi.Core.Models.IsletmeKullanici">
+    <Position X="6.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAoAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\IsletmeKullanici.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ElektronikAtikProjesi.Core.Models.Kullanici">
+    <Position X="2.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgEAAAAIAAIAAAEAAAAAAAAAAAAAAAAAAAAAAAAAIAI=</HashCode>
+      <FileName>Models\Kullanici.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ElektronikAtikProjesi.Core.Models.Pil">
+    <Position X="0.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAIAACAAAA=</HashCode>
+      <FileName>Models\Pil.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ElektronikAtikProjesi.Core.Models.Telefon">
+    <Position X="2.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAIAAAAAAA=</HashCode>
+      <FileName>Models\Telefon.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ElektronikAtikProjesi.Core.Services.AtikYonetimServisi">
+    <Position X="8.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAQABAAAAgAAEAAAAAgAABAAAAAAAAAAAoAAAAAAA=</HashCode>
+      <FileName>Services\AtikYonetimServisi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ElektronikAtikProjesi.Core.Services.GeriDonusumMerkezi">
+    <Position X="10.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAACAAAAAAAAAAgAEAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Services\GeriDonusumMerkezi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="ElektronikAtikProjesi.Core.Interfaces.IGeriDonusturulebilir">
+    <Position X="10.25" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAQAAAA=</HashCode>
+      <FileName>Interfaces\IGeriDonusturulebilir.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
